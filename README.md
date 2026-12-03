@@ -30,7 +30,7 @@ The analysis focuses on:
 - **Fraudulent Transactions:** 7,506
 - **Legitimate Transactions:** 1,289,169
 
-Dataset Link: https://www.kaggle.com/datasets/kartik2112/fraud-detection
+Dataset link: https://www.kaggle.com/datasets/kartik2112/fraud-detection
 
 *Note: The raw dataset is not included in this repository due to its size. Download it from Kaggle to reproduce the analysis.*
 
@@ -78,11 +78,11 @@ Developed a rule-based risk classification system using historical transaction p
 Transactions were classified into four risk levels:
 
 | Risk Level | Risk Score |
-
-| Low        |          0 |
-| Medium     |          1 |
-| High       |          2 |
-| Critical   |          3 |
+|---|---:|
+| Low | 0 |
+| Medium | 1 |
+| High | 2 |
+| Critical | 3 |
 
 ## Key Findings
 
@@ -93,12 +93,12 @@ Transactions were classified into four risk levels:
 
 ### High-Risk Transaction Patterns
 
-| Transaction Pattern           | Historical Fraud Rate |
-
-| 500–1K + 23:00 + Misc Net     | 97.18% |
-| 500–1K + 22:00 + Misc Net     | 94.52% |
+| Transaction Pattern | Historical Fraud Rate |
+|---|---:|
+| 500–1K + 23:00 + Misc Net | 97.18% |
+| 500–1K + 22:00 + Misc Net | 94.52% |
 | 100–500 + 23:00 + Grocery POS | 93.04% |
-| 1K–5K + 22:00 + Shopping Net  | 89.04% |
+| 1K–5K + 22:00 + Shopping Net | 89.04% |
 
 *These are historical patterns in the analyzed dataset, not guaranteed predictions of future fraud.*
 
@@ -107,11 +107,11 @@ Transactions were classified into four risk levels:
 A rule-based alert mechanism was developed to classify transactions into different risk levels.
 
 | Risk Level | Fraud Rate |
-
-| Low        | 0.36% |
-| Medium     | 37.81% |
-| High       | 80.44% |
-| Critical   | 91.13% |
+|---|---:|
+| Low | 0.36% |
+| Medium | 37.81% |
+| High | 80.44% |
+| Critical | 91.13% |
 
 ### Alert Performance
 
@@ -146,6 +146,7 @@ High-risk transaction patterns, risk combinations and fraud alert analysis.
 
 ## Repository Structure
 
+```text
 credit-card-fraud-detection-analysis/
 │
 ├── 01_data_understanding.ipynb
@@ -167,7 +168,9 @@ credit-card-fraud-detection-analysis/
 
 1. Clone this repository:
 
- https://github.com/Himanshu-Agarwal-2414/credit-card-fraud-detection-analysis.git
+```bash
+git clone https://github.com/Himanshu-Agarwal-2414/credit-card-fraud-detection-analysis.git
+```
 
 2. Install Python and Jupyter Notebook.
 
